@@ -1,0 +1,88 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Miguel's Portfolio</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+</head>
+	
+<style>
+	body{
+		font-family: Arial, Helvectica, sans-serif;
+		margin: 0;
+		padding: 30px;
+		background: lightblue;
+	} h1 {
+		text-align: center;
+		margin-bottom: 10px;
+	} p {
+		text-align: center;
+		color: yellowgreen;
+	} .portfolio-box {
+		margin: 30px auto;
+		max-width: 1100px;
+		padding: 20px;
+		background: lightgreen;
+		border: 2px solid pink;
+		display: flex;
+		flex-wrap: wrap;
+		gap: 20px;
+		justify-content: center;
+	} figure {
+		width: 300px;
+		margin: 0;
+		text-align: center;
+	} figure img {
+		width: 300px;
+        height: 200px;
+        object-fit: cover;
+        border-radius: 8px;
+        border: 4px solid darkgreen;
+        transition: transform 0.3s ease;
+	} figure img:hover {
+		transform: scale(1.05);
+	} figcaption {
+		margin-top: 10px;
+		font-size: 14px;
+		color: darkred;
+	} figcaption sweet {
+		display: block;
+        margin-bottom: 5px;
+	}
+</style>
+
+<body>
+<h1>Miguel's Portfolio</h1>
+<p>Click an image to see it better up close.</p>
+<div class="portfolio-box">
+	<figure>
+		<a href="glowposter.jpg" target="_blank">
+            <img src="glowposter.jpg" alt="Glow to Grow Event Poster">
+        </a>
+        <figcaption>
+            <sweet>Glow to Grow Event Poster</sweet>
+            Neon-themed promotional poster designed for an indoor family event. This was an unofficial event proposed by someone else. This poster was made by me!
+        </figcaption>
+	</figure>
+	<figure>
+		<a href="cranegreenleaf.jpg" target="_blank">
+            <img src="cranegreenleaf.jpg" alt="Origami Crane with Leaf">
+        </a>
+        <figcaption>
+            <sweet>Origami Crane with Leaf</sweet>
+            Outdoor photography capturing depth of field and natural lighting. I love origami, so I decided to use a lot my folded creations for my photo submissions.
+        </figcaption>
+	</figure>
+	<figure>
+		<a href="sweetcrane.jpg" target="_blank">
+            <img src="sweetcrane.jpg" alt="Sweet Crane Composition">
+        </a>
+        <figcaption>
+            <sweet>Sweet Crane Composition</sweet>
+            Contrast study using scale and color between two origami cranes. I made the giant crane myself! My photography class had access to giant walls of paper!
+        </figcaption>
+	</figure>
+
+</div>
+</body>
+</html>
